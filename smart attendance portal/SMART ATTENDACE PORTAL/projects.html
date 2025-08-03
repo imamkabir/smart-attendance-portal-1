@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects - AUReviewBot</title>
+  <link rel="stylesheet" href="projects.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="container glass">
+    <header>
+      <h1>🛠️ Projects</h1>
+      <p>All ongoing and completed automation tools by the IT team.</p>
+    </header>
+
+    <div class="projects-grid">
+      <div class="project-card" onclick="openModal('modal1')">
+        <h2>AUReviewBot</h2>
+        <p>AI-powered applicant reviewer for smart auto-admissions.</p>
+        <a href="#">View Details</a>
+      </div>
+
+      <div class="project-card" onclick="openModal('modal2')">
+        <h2>Proctor Analyzer</h2>
+        <p>Simulates and audits exam proctor systems using browser AI.</p>
+        <a href="#">View Details</a>
+      </div>
+
+      <div class="project-card" onclick="openModal('modal3')">
+        <h2>Iconic Portal Lite</h2>
+        <p>Lightweight student portal clone for quick academic tasks.</p>
+        <a href="#">View Details</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALS -->
+  <div class="modal" id="modal1">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal1')">&times;</span>
+      <h2>AUReviewBot</h2>
+      <p><strong>Status:</strong> ✅ Completed</p>
+      <p><strong>Tech Used:</strong> Python, Selenium, GPT API</p>
+      <p><strong>What It Does:</strong><br>
+        Automatically reads applicant data, matches program requirements, and recommends admission decisions.
+      </p>
+      <p><strong>Use Case:</strong> Saves 80% review time for staff.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal2">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal2')">&times;</span>
+      <h2>Proctor Analyzer</h2>
+      <p><strong>Status:</strong> 🔄 Ongoing</p>
+      <p><strong>Tech Used:</strong> Burp Suite, Selenium, Chromium</p>
+      <p><strong>What It Does:</strong><br>
+        Simulates login/session behavior, analyzes browser patterns, and audits exam system security.
+      </p>
+      <p><strong>Use Case:</strong> Ethical hacking & bypass testbed.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal3">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal3')">&times;</span>
+      <h2>Iconic Portal Lite</h2>
+      <p><strong>Status:</strong> ✅ Completed</p>
+      <p><strong>Tech Used:</strong> HTML, CSS, WebView</p>
+      <p><strong>What It Does:</strong><br>
+        A mini clone of the student portal that works on low-bandwidth connections.
+      </p>
+      <p><strong>Use Case:</strong> Fast access on mobile & tablets.</p>
+    </div>
+  </div>
+
+  <script>
+    function openModal(id) {
+      document.getElementById(id).style.display = 'flex';
+    }
+    function closeModal(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+  </script>
+</body>
+</html>

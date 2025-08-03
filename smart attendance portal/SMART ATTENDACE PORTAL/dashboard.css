@@ -1,0 +1,134 @@
+/* === Reset & Fonts === */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    background: #f0f0f3;
+    color: #333;
+    transition: all 0.3s ease;
+  }
+  
+  body.dark {
+    background: #0e0e0e;
+    color: #f0f0f0;
+  }
+  
+  /* === Sidebar === */
+  .sidebar {
+    width: 240px;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    padding: 25px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    backdrop-filter: blur(15px);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 2px 0 20px rgba(0, 0, 0, 0.4);
+  }
+  
+  .sidebar h2 {
+    font-size: 20px;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+    font-weight: 600;
+  }
+  
+  .sidebar nav a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 20px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    font-weight: 500;
+  }
+  
+  .sidebar nav a:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    box-shadow: 0 0 15px #00ffe0;
+  }
+  
+  /* === Main Content === */
+  .main-content {
+    margin-left: 240px;
+    padding: 40px;
+    flex: 1;
+    min-height: 100vh;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+  
+  /* === Toggle Button === */
+  #toggleMode {
+    padding: 10px 20px;
+    background: #00ffe0;
+    color: #000;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 0 12px #00ffe0;
+    transition: 0.3s ease;
+  }
+  
+  #toggleMode:hover {
+    background: #00ddc0;
+    box-shadow: 0 0 20px #00ffe0;
+  }
+  
+  body.dark #toggleMode {
+    background: #222;
+    color: #fff;
+    box-shadow: 0 0 10px #00ffe0;
+  }
+  
+  body.dark #toggleMode:hover {
+    background: #333;
+  }
+  
+  /* === Cards Section === */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+  }
+  
+  .card {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 255, 200, 0.2);
+  }
+  
+  body.dark .card {
+    background: rgba(25, 25, 25, 0.85);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.05);
+  }
+  
+  .card h3 {
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  
+  .card p {
+    font-size: 1.2rem;
+    margin: 0;
+  }
+  

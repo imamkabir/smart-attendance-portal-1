@@ -1,0 +1,112 @@
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background: linear-gradient(120deg, #e0c3fc, #8ec5fc);
+    color: #222;
+  }
+  
+  .top-bar {
+    background: rgba(255, 255, 255, 0.4);
+    padding: 20px 30px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+  }
+  
+  .top-bar h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+  
+  .top-bar p {
+    margin: 4px 0 0;
+    font-size: 15px;
+    color: #444;
+  }
+  
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+  }
+  
+  .stat-card {
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    border-left: 5px solid #1e90ff;
+    transition: 0.3s ease;
+  }
+  
+  .stat-card:hover {
+    transform: scale(1.02);
+  }
+  
+  .stat-card.success { border-left-color: #00c851; }
+  .stat-card.danger { border-left-color: #ff4444; }
+  .stat-card.warn   { border-left-color: #ffbb33; }
+  
+  .stat-card h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+  }
+  
+  .stat-card p {
+    font-size: 26px;
+    font-weight: bold;
+  }
+  
+  .chart-section {
+    margin: 0 30px 30px;
+    padding: 20px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  }
+  
+  .chart-section h2 {
+    margin-bottom: 15px;
+  }
+  
+  .activity {
+    margin: 0 30px 40px;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  .activity h2 {
+    margin-bottom: 15px;
+  }
+  
+  .activity ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .activity li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    font-size: 16px;
+  }
+  
+  .activity li:last-child {
+    border-bottom: none;
+  }
+  
+  .footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    color: #333;
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(6px);
+  }
+  

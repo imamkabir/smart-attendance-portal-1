@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings - AUReviewBot</title>
+  <link rel="stylesheet" href="settings.css" />
+</head>
+<body>
+  <div class="settings-container">
+    <aside class="sidebar">
+      <h2>Settings</h2>
+      <ul class="menu">
+        <li class="active" onclick="showSection('profile')">Profile</li>
+        <li onclick="showSection('email')">Email</li>
+        <li onclick="showSection('password')">Password</li>
+        <li onclick="showSection('theme')">Theme</li>
+        <li onclick="showSection('notifications')">Notifications</li>
+        <li onclick="showSection('danger')">Danger Zone</li>
+      </ul>
+      <a href="dashboard.html" class="back-btn">← Back to Dashboard</a>
+    </aside>
+
+    <main class="content">
+      <section id="profile" class="active-section">
+        <h3>Update Profile</h3>
+        <input type="text" placeholder="Your name" value="Imam Kabir" />
+        <input type="text" placeholder="Phone" value="0909500022" />
+        <button>Save Changes</button>
+      </section>
+
+      <section id="email">
+        <h3>Update Email</h3>
+        <input type="email" placeholder="Your email" value="imamkabir97@gmail.com" />
+        <button>Update Email</button>
+      </section>
+
+      <section id="password">
+        <h3>Change Password</h3>
+        <input type="password" placeholder="Current Password" />
+        <input type="password" placeholder="New Password" />
+        <button>Change Password</button>
+      </section>
+
+      <section id="theme">
+        <h3>Choose Theme</h3>
+        <button onclick="setTheme('light')">🌞 Light Mode</button>
+        <button onclick="setTheme('dark')">🌙 Dark Mode</button>
+      </section>
+
+      <section id="notifications">
+        <h3>Notification Settings</h3>
+        <label><input type="checkbox" checked /> Email Alerts</label><br/>
+        <label><input type="checkbox" /> SMS Alerts</label>
+        <button>Save</button>
+      </section>
+
+      <section id="danger">
+        <h3>Danger Zone</h3>
+        <button class="delete-btn">⚠️ Delete Account</button>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(sec => sec.classList.remove('active-section'));
+      document.getElementById(id).classList.add('active-section');
+      document.querySelectorAll('.menu li').forEach(li => li.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+
+    function setTheme(mode) {
+      document.body.setAttribute("data-theme", mode);
+    }
+  </script>
+</body>
+</html>
